@@ -1,0 +1,147 @@
+:root {
+  color-scheme: light;
+  color: #3a2a1f;
+  background: #fff7ed;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fff7eb 0%, #f7f5f2 45%, #ede8e3 100%);
+  color: #333;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hero {
+  padding: 3rem 1.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(247, 245, 242, 0.95));
+  border-bottom: 1px solid rgba(34, 34, 34, 0.08);
+}
+
+.hero__content {
+  max-width: 38rem;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: #e8d6c3;
+  color: #7e5a3c;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 4vw, 4.5rem);
+  letter-spacing: -0.05em;
+  color: #2a1f14;
+}
+
+.hero p {
+  max-width: 30rem;
+  margin: 1.25rem auto 0;
+  color: #4b433f;
+  font-size: 1.05rem;
+}
+
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding-bottom: 3rem;
+}
+
+.menu-section {
+  margin-top: 2.5rem;
+  padding: 1.5rem 0;
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #2a1f14;
+}
+
+.section-header p {
+  margin: 0;
+  color: #6c6258;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.menu-card {
+  padding: 1.5rem;
+  border-radius: 1.4rem;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(59, 48, 37, 0.08);
+  box-shadow: 0 16px 40px rgba(71, 55, 40, 0.08);
+}
+
+.menu-card h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.2rem;
+  color: #2a1f14;
+}
+
+.menu-card .price {
+  margin: 0 0 1rem;
+  font-weight: 700;
+  color: #7e5a3c;
+}
+
+.menu-card p {
+  margin: 0;
+  color: #5f5650;
+}
+
+.alternate {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(251, 248, 244, 0.95));
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem 1rem 3rem;
+  color: #6c6258;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 2rem 1rem 1.5rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
